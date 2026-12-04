@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		4rP5SiKv+Bu2eT4v0i88H0R9mLM=
+		7k7xC8VzOqbXaqE5K00GfJovkpw=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		dstDwu7QjGPXrUl52r5trEv0Tw8=
+		0j442S7qMxP+oC5UKAB9t6iJaqY=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		b+0W8/cfLpH2KlGNgNZOyvsBbnE=
+		7B7cgG+e7VE/DrdvkAK/a7MluiE=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		7qKkLrQ+Bl7Oh810eV/IGFMJTIk=
+		64IKKw/mnuEGd4506QplMgd3HEg=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		b+0W8/cfLpH2KlGNgNZOyvsBbnE=
+		7B7cgG+e7VE/DrdvkAK/a7MluiE=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		b4egGXZISksLoCyjbuH9AQ69F5U=
+		O/Qr9Da2swj0H9Ha1H4mjTQiGNs=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		dstDwu7QjGPXrUl52r5trEv0Tw8=
+		0j442S7qMxP+oC5UKAB9t6iJaqY=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		caq11v0YS4aA7tKICs2OQVX9rMA=
+		HZulueGznlenXBjNgbdeqQy3pSI=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		a+g3N2PRqk43ET3QUDTUn6AVkvE=
+		VnKgoi5x7N0M+hK1WokJiXqbXug=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		caq11v0YS4aA7tKICs2OQVX9rMA=
+		HZulueGznlenXBjNgbdeqQy3pSI=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		bPU44Aj0hyQZjSLTBzb8bYMaEnQ=
+		2vBKo9MNOQhBU5G1bXDd2rk55Ro=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>default.metallib</key>
 		<data>
-		QjMXELpsumTOBk7a4w+yf/sRu5c=
+		GW7lFnTx1mgprGv3gOdg/yX3Zk0=
 		</data>
 		<key>ring_100.png</key>
 		<data>
@@ -86,70 +86,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yU8XhZ4BwOYWbJUA3Rje+MAjG4HR/YCagxpf5QUiboY=
+			EcmoheWsBOzI5GCjYTw6I7KYcWiuuQUdLqhR+VGgbR0=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			u/i0m+15yGVAW2IYVUVoSUpejGbsI/CpsW+txIL0VOU=
+			dCCiFPwc3e0SJRAWKpAyh9G0hYpDL6EpnkfYe/ADxCc=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XLT6d2i+5zeo1nF0fcAHKEgUng0DtAhdN4MvbEth0sY=
+			aXrH76z3oHZFUUoMdoNtzXrrRVs5N5on6fUdYOCzW2w=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			u/i0m+15yGVAW2IYVUVoSUpejGbsI/CpsW+txIL0VOU=
+			dCCiFPwc3e0SJRAWKpAyh9G0hYpDL6EpnkfYe/ADxCc=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ucj8YjKn8gUxeflodHwPLCSLlpQtvYBIeKOzZVfvQrI=
+			H5nHcEXVgXkjS5n1kwVO4Y+9HmhEl/66bg7VpCh2kho=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yU8XhZ4BwOYWbJUA3Rje+MAjG4HR/YCagxpf5QUiboY=
+			EcmoheWsBOzI5GCjYTw6I7KYcWiuuQUdLqhR+VGgbR0=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7TzISHsJmI4i4hyh7Ekd0UapotqsORhsXS20Uf6/998=
+			/xmTrSnzvaB7sUrbLVLQVYIofIHZCJOXaWU5m7MjrfA=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			otTRBTOt6TagJiVOeHnWpxnouWAftN3WvGYvAW3e4mg=
+			QBMatQY0YCwpGJjicV3r7YifkE1AL0hrvJF6FzkNW1g=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7TzISHsJmI4i4hyh7Ekd0UapotqsORhsXS20Uf6/998=
+			/xmTrSnzvaB7sUrbLVLQVYIofIHZCJOXaWU5m7MjrfA=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			i4+dTwkl7wNsIclFQCD+avrU6zzLDY9Yb7fsyFwgNn0=
+			JwCgF0LqbCHG+ZE4ibMhtqw7YigzoYIvgm5GpPUzpMQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -170,7 +170,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+3NUrbQ7Dx5M0lLM9ydnbc60KL3RLZ++8RKAN9ITm+k=
+			poWP1C6YBppFyPMwqNgGRf0hagUsSlFKYccznRzwMUg=
 			</data>
 		</dict>
 		<key>ring_100.png</key>

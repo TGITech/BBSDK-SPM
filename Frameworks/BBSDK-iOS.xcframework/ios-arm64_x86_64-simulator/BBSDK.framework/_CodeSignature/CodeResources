@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		rzJspdCxTeMFf7diajpPtmkFTi8=
+		nTmF9nYNnnIPCf2+V/vm4X+fNug=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		aiRw2LgKBCayFZk9HmRi7qQ/Png=
+		nHP9QlcwNkaAz0SjH26a1STAJ10=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		uL4P9vDus0l6cE2DZ6COCrxP9Rs=
+		rjk1oJzP9iRPA+L5FdS7X2+mskI=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ZZO44oUAv62InaslmRB8xIOUKvU=
+		+YK0sKV9VqBhn6WDHaEOSsaIbR0=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		uL4P9vDus0l6cE2DZ6COCrxP9Rs=
+		rjk1oJzP9iRPA+L5FdS7X2+mskI=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		AraylQir/BJlI8iUEvEMWggXcZg=
+		WwLCMBIaWekeKZCtwC+EnV8OLXU=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		aiRw2LgKBCayFZk9HmRi7qQ/Png=
+		nHP9QlcwNkaAz0SjH26a1STAJ10=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		d2e26qK8exuFvGmoXu0ktP1AHxc=
+		/9lR/XLEoT87Mr3yJNWSnoNJEL4=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		3PrachYA1sC6x6LVaFXLs46S7O4=
+		qixKujLDNKM0BSt8uHZhiX0kk1A=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		d2e26qK8exuFvGmoXu0ktP1AHxc=
+		/9lR/XLEoT87Mr3yJNWSnoNJEL4=
 		</data>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		xSt9pd2ArUHdUojA4qOzCVZDPSU=
+		D256qbCD8Ul9WyGkf9mGCNGYld8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>default.metallib</key>
 		<data>
-		QF/woXIxL2Ys34RUvan6C2IuwGg=
+		1ZnJpey2+FRKCd0i5e9bbUhaFH0=
 		</data>
 		<key>ring_100.png</key>
 		<data>
@@ -86,70 +86,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ea7fB2dkM1i3hGnHZBbwBRbNyHKnfABevuseEZcp9Uk=
+			xNUVyMRRct3k1kbcYHQ9GNvl9YyemW5AiVEin4nmoNw=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eCc2fBEoEu/eN4+Z2nw/Dd2cY0p3glDDI4LoFeCKn7M=
+			1EjngWehCyPEmYakcphDxzvWZSSszBKN8OYNnW1Y1MY=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			I4EjcSCduHoWdNOguSvNxhhjeLAO8lGjIcexfYXYfos=
+			ITHTAD+gRkjQMEElklqLxhVl5jReEbTSVcFxO3yd57c=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eCc2fBEoEu/eN4+Z2nw/Dd2cY0p3glDDI4LoFeCKn7M=
+			1EjngWehCyPEmYakcphDxzvWZSSszBKN8OYNnW1Y1MY=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NM6OXdEiRnVvjiV+ol14wxb7qw3Jo0lASOleUbZ25EM=
+			p0VdLCjjBA11fVUOOVUC5to6drJOdM5AuOlm2qOm9Dw=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ea7fB2dkM1i3hGnHZBbwBRbNyHKnfABevuseEZcp9Uk=
+			xNUVyMRRct3k1kbcYHQ9GNvl9YyemW5AiVEin4nmoNw=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NlUK0Sm2J9IXNC68ZjJLh2hZuLAjqLnmZ8wLlnz6EW0=
+			adwnRCOlyNJfe49C7H8rjNWxz1M7A1OIA6DJWzipJ58=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			youScCqv8+4287b/xNMV1haCnKpZWtJnPINX3rJFP/k=
+			BZ/nHZtJxwadErCh/ioZLQrGEXGtxpr5prgpwjrSwcc=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NlUK0Sm2J9IXNC68ZjJLh2hZuLAjqLnmZ8wLlnz6EW0=
+			adwnRCOlyNJfe49C7H8rjNWxz1M7A1OIA6DJWzipJ58=
 			</data>
 		</dict>
 		<key>Modules/BBSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			M7uU5nlRekt6h+4/jaK7zjU3daYwjh7/qPTpgQ/Jdag=
+			5sfU7EaY6Lw6T8ZVsDbEACz5d6YcW8qPVzm+70ShW50=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -170,7 +170,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7XbZfwjfLGFSPQfXeafrJdRJCFMjaDCZmX+Bd0Aqg3Q=
+			xQ4yt1+aAm0cGTwrOAn6jeo7/ttXuEr9Uv81DFT+fG0=
 			</data>
 		</dict>
 		<key>ring_100.png</key>

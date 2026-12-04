@@ -1416,7 +1416,8 @@
               "HasInitialValue",
               "Final",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -1464,7 +1465,8 @@
             "moduleName": "BBSDK",
             "declAttributes": [
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "hasStorage": true,
             "accessors": [
@@ -1552,7 +1554,8 @@
             "mangledName": "$s5BBSDK19BBFeatureControllerCACycfc",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           },
@@ -1578,7 +1581,8 @@
             "mangledName": "$s5BBSDK19BBFeatureControllerC3setyyAA0B7OptionsVF",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -1604,7 +1608,8 @@
             "mangledName": "$s5BBSDK19BBFeatureControllerC6enableyyAA0B7OptionsVF",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -1630,7 +1635,8 @@
             "mangledName": "$s5BBSDK19BBFeatureControllerC7disableyyAA0B7OptionsVF",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -1650,7 +1656,8 @@
             "mangledName": "$s5BBSDK19BBFeatureControllerC5resetyyF",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -1676,7 +1683,8 @@
             "mangledName": "$s5BBSDK19BBFeatureControllerC6toggleyyAA0B7OptionsVF",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -1703,7 +1711,8 @@
             "mangledName": "$s5BBSDK19BBFeatureControllerC9isEnabledySbAA0B7OptionsVF",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           }
@@ -2897,9 +2906,12 @@
             "mangledName": "$s5BBSDK8BBPlayerV11displayNameSSvp",
             "moduleName": "BBSDK",
             "declAttributes": [
+              "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
+            "isLet": true,
+            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -2917,6 +2929,7 @@
                 "usr": "s:5BBSDK8BBPlayerV11displayNameSSvg",
                 "mangledName": "$s5BBSDK8BBPlayerV11displayNameSSvg",
                 "moduleName": "BBSDK",
+                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -4032,7 +4045,8 @@
             "mangledName": "$s5BBSDK12BBDepthScaleV3far4nearAC12CoreGraphics7CGFloatV_AHtcfc",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           },
@@ -5049,7 +5063,8 @@
             "mangledName": "$s5BBSDK12BBSlotLayoutV5scale4lift6anchor10depthScale6bounce4tilt10isOccluded6zIndexAC12CoreGraphics7CGFloatV_ANSgSo7CGPointVSgAA07BBDepthH0VSgA2NSbSgSiSgtcfc",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           },
@@ -5506,7 +5521,8 @@
             "mangledName": "$s5BBSDK10BBKeyframeV2at5value6easingACSd_SdSaySdGSgtcfc",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           },
@@ -8437,6 +8453,37 @@
       },
       {
         "kind": "Import",
+        "name": "simd",
+        "printedName": "simd",
+        "declKind": "Import",
+        "moduleName": "BBSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "BBSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BBSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "BBSDK"
+      },
+      {
+        "kind": "Import",
         "name": "SwiftDraw",
         "printedName": "SwiftDraw",
         "declKind": "Import",
@@ -8464,6 +8511,23 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BBSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ImageIO",
+        "printedName": "ImageIO",
+        "declKind": "Import",
+        "moduleName": "BBSDK"
       },
       {
         "kind": "Import",
@@ -8851,7 +8915,10 @@
             "declKind": "EnumElement",
             "usr": "s:5BBSDK11BBFpsOptionO7fps5994yA2CmF",
             "mangledName": "$s5BBSDK11BBFpsOptionO7fps5994yA2CmF",
-            "moduleName": "BBSDK"
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -8888,7 +8955,10 @@
             "declKind": "EnumElement",
             "usr": "s:5BBSDK11BBFpsOptionO7fps2997yA2CmF",
             "mangledName": "$s5BBSDK11BBFpsOptionO7fps2997yA2CmF",
-            "moduleName": "BBSDK"
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -8907,7 +8977,8 @@
             "mangledName": "$s5BBSDK11BBFpsOptionO5valueSdvp",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "accessors": [
               {
@@ -9032,7 +9103,8 @@
         "mangledName": "$s5BBSDK11BBFpsOptionO",
         "moduleName": "BBSDK",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
         "conformances": [
           {
@@ -10198,7 +10270,10 @@
             "declKind": "EnumElement",
             "usr": "s:5BBSDK13BBScalingModeO3fityA2CmF",
             "mangledName": "$s5BBSDK13BBScalingModeO3fityA2CmF",
-            "moduleName": "BBSDK"
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -10235,7 +10310,10 @@
             "declKind": "EnumElement",
             "usr": "s:5BBSDK13BBScalingModeO4zoomyA2CmF",
             "mangledName": "$s5BBSDK13BBScalingModeO4zoomyA2CmF",
-            "moduleName": "BBSDK"
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -10272,7 +10350,10 @@
             "declKind": "EnumElement",
             "usr": "s:5BBSDK13BBScalingModeO7stretchyA2CmF",
             "mangledName": "$s5BBSDK13BBScalingModeO7stretchyA2CmF",
-            "moduleName": "BBSDK"
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -10291,7 +10372,8 @@
             "mangledName": "$s5BBSDK13BBScalingModeO11stringValueSSvp",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "accessors": [
               {
@@ -10331,7 +10413,8 @@
             "mangledName": "$s5BBSDK13BBScalingModeO12videoGravitySo012AVLayerVideoE0avp",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "accessors": [
               {
@@ -10432,7 +10515,8 @@
         "mangledName": "$s5BBSDK13BBScalingModeO",
         "moduleName": "BBSDK",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
         "enumRawTypeName": "Int",
         "conformances": [
@@ -11182,7 +11266,8 @@
             "mangledName": "$s5BBSDK7BBErrorV4area4code7message10underlyingA2C4AreaO_SiS2SSgtcfc",
             "moduleName": "BBSDK",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           },
@@ -11923,6 +12008,466 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BBSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BBSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BBSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BBFrameTime",
+        "printedName": "BBFrameTime",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "timecode",
+            "printedName": "timecode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:5BBSDK11BBFrameTimeV8timecodeSSvp",
+            "mangledName": "$s5BBSDK11BBFrameTimeV8timecodeSSvp",
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5BBSDK11BBFrameTimeV8timecodeSSvg",
+                "mangledName": "$s5BBSDK11BBFrameTimeV8timecodeSSvg",
+                "moduleName": "BBSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "wallclock",
+            "printedName": "wallclock",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Date?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:5BBSDK11BBFrameTimeV9wallclock10Foundation4DateVSgvp",
+            "mangledName": "$s5BBSDK11BBFrameTimeV9wallclock10Foundation4DateVSgvp",
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.Date?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Date",
+                        "printedName": "Foundation.Date",
+                        "usr": "s:10Foundation4DateV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5BBSDK11BBFrameTimeV9wallclock10Foundation4DateVSgvg",
+                "mangledName": "$s5BBSDK11BBFrameTimeV9wallclock10Foundation4DateVSgvg",
+                "moduleName": "BBSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "period",
+            "printedName": "period",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:5BBSDK11BBFrameTimeV6periodSiSgvp",
+            "mangledName": "$s5BBSDK11BBFrameTimeV6periodSiSgvp",
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Int?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5BBSDK11BBFrameTimeV6periodSiSgvg",
+                "mangledName": "$s5BBSDK11BBFrameTimeV6periodSiSgvg",
+                "moduleName": "BBSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "gameClock",
+            "printedName": "gameClock",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:5BBSDK11BBFrameTimeV9gameClockSSSgvp",
+            "mangledName": "$s5BBSDK11BBFrameTimeV9gameClockSSSgvp",
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5BBSDK11BBFrameTimeV9gameClockSSSgvg",
+                "mangledName": "$s5BBSDK11BBFrameTimeV9gameClockSSSgvg",
+                "moduleName": "BBSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "description",
+            "printedName": "description",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:5BBSDK11BBFrameTimeV11descriptionSSvp",
+            "mangledName": "$s5BBSDK11BBFrameTimeV11descriptionSSvp",
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5BBSDK11BBFrameTimeV11descriptionSSvg",
+                "mangledName": "$s5BBSDK11BBFrameTimeV11descriptionSSvg",
+                "moduleName": "BBSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:5BBSDK11BBFrameTimeV9hashValueSivp",
+            "mangledName": "$s5BBSDK11BBFrameTimeV9hashValueSivp",
+            "moduleName": "BBSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5BBSDK11BBFrameTimeV9hashValueSivg",
+                "mangledName": "$s5BBSDK11BBFrameTimeV9hashValueSivg",
+                "moduleName": "BBSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:5BBSDK11BBFrameTimeV4hash4intoys6HasherVz_tF",
+            "mangledName": "$s5BBSDK11BBFrameTimeV4hash4intoys6HasherVz_tF",
+            "moduleName": "BBSDK",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BBFrameTime",
+                "printedName": "BBSDK.BBFrameTime",
+                "usr": "s:5BBSDK11BBFrameTimeV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BBFrameTime",
+                "printedName": "BBSDK.BBFrameTime",
+                "usr": "s:5BBSDK11BBFrameTimeV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:5BBSDK11BBFrameTimeV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s5BBSDK11BBFrameTimeV2eeoiySbAC_ACtFZ",
+            "moduleName": "BBSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:5BBSDK11BBFrameTimeV",
+        "mangledName": "$s5BBSDK11BBFrameTimeV",
+        "moduleName": "BBSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -12024,6 +12569,13 @@
         "kind": "Import",
         "name": "Metal",
         "printedName": "Metal",
+        "declKind": "Import",
+        "moduleName": "BBSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
         "declKind": "Import",
         "moduleName": "BBSDK"
       },
@@ -13269,6 +13821,51 @@
           {
             "kind": "Function",
             "name": "mediaSession",
+            "printedName": "mediaSession(_:didChangeFrameTime:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BBMediaSession",
+                "printedName": "BBSDK.BBMediaSession",
+                "usr": "s:5BBSDK14BBMediaSessionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "BBSDK.BBFrameTime?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BBFrameTime",
+                    "printedName": "BBSDK.BBFrameTime",
+                    "usr": "s:5BBSDK11BBFrameTimeV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:5BBSDK28BBMediaSessionChangeDelegateP05mediaC0_03didD9FrameTimeyAA0bC0C_AA07BBFrameI0VSgtF",
+            "mangledName": "$s5BBSDK28BBMediaSessionChangeDelegateP05mediaC0_03didD9FrameTimeyAA0bC0C_AA07BBFrameI0VSgtF",
+            "moduleName": "BBSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : BBSDK.BBMediaSessionChangeDelegate>",
+            "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionChangeDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Custom",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "mediaSession",
             "printedName": "mediaSession(_:didChangeBallPosition:timecode:mediaTime:)",
             "children": [
               {
@@ -13442,6 +14039,50 @@
             "declKind": "Func",
             "usr": "s:5BBSDK28BBMediaSessionChangeDelegatePAAE05mediaC0_03didD15SelectedPlayers5byTapyAA0bC0C_ShySSGSbtF",
             "mangledName": "$s5BBSDK28BBMediaSessionChangeDelegatePAAE05mediaC0_03didD15SelectedPlayers5byTapyAA0bC0C_ShySSGSbtF",
+            "moduleName": "BBSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : BBSDK.BBMediaSessionChangeDelegate>",
+            "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionChangeDelegate>",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "mediaSession",
+            "printedName": "mediaSession(_:didChangeFrameTime:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BBMediaSession",
+                "printedName": "BBSDK.BBMediaSession",
+                "usr": "s:5BBSDK14BBMediaSessionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "BBSDK.BBFrameTime?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BBFrameTime",
+                    "printedName": "BBSDK.BBFrameTime",
+                    "usr": "s:5BBSDK11BBFrameTimeV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:5BBSDK28BBMediaSessionChangeDelegatePAAE05mediaC0_03didD9FrameTimeyAA0bC0C_AA07BBFrameI0VSgtF",
+            "mangledName": "$s5BBSDK28BBMediaSessionChangeDelegatePAAE05mediaC0_03didD9FrameTimeyAA0bC0C_AA07BBFrameI0VSgtF",
             "moduleName": "BBSDK",
             "genericSig": "<τ_0_0 where τ_0_0 : BBSDK.BBMediaSessionChangeDelegate>",
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionChangeDelegate>",
@@ -15365,7 +16006,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15389,7 +16031,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15413,7 +16056,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15462,7 +16106,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15486,7 +16131,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15510,7 +16156,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15534,7 +16181,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15583,7 +16231,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15607,7 +16256,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15631,7 +16281,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15661,7 +16312,8 @@
             "sugared_genericSig": "<Self where Self : BBSDK.BBMediaSessionControlling>",
             "protocolReq": true,
             "declAttributes": [
-              "Custom"
+              "Custom",
+              "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
@@ -15805,7 +16457,8 @@
         "sugared_genericSig": "<Self : AnyObject>",
         "declAttributes": [
           "AccessControl",
-          "Custom"
+          "Custom",
+          "RawDocComment"
         ],
         "conformances": [
           {
@@ -15972,7 +16625,8 @@
             "declAttributes": [
               "Final",
               "Custom",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "accessors": [
               {
@@ -16088,7 +16742,8 @@
             "declAttributes": [
               "Final",
               "Custom",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "accessors": [
               {
@@ -16204,7 +16859,8 @@
             "declAttributes": [
               "Final",
               "Custom",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "accessors": [
               {
@@ -18836,6 +19492,70 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "frameTime",
+            "printedName": "frameTime",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "BBSDK.BBFrameTime?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BBFrameTime",
+                    "printedName": "BBSDK.BBFrameTime",
+                    "usr": "s:5BBSDK11BBFrameTimeV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:5BBSDK14BBMediaSessionC9frameTimeAA07BBFrameE0VSgvp",
+            "mangledName": "$s5BBSDK14BBMediaSessionC9frameTimeAA07BBFrameE0VSgvp",
+            "moduleName": "BBSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "BBSDK.BBFrameTime?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BBFrameTime",
+                        "printedName": "BBSDK.BBFrameTime",
+                        "usr": "s:5BBSDK11BBFrameTimeV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5BBSDK14BBMediaSessionC9frameTimeAA07BBFrameE0VSgvg",
+                "mangledName": "$s5BBSDK14BBMediaSessionC9frameTimeAA07BBFrameE0VSgvg",
+                "moduleName": "BBSDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Function",
             "name": "player",
             "printedName": "player(at:)",
@@ -19141,7 +19861,8 @@
             "moduleName": "BBSDK",
             "declAttributes": [
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -19193,7 +19914,8 @@
             "moduleName": "BBSDK",
             "declAttributes": [
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -19253,7 +19975,8 @@
             "moduleName": "BBSDK",
             "declAttributes": [
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -19313,7 +20036,8 @@
             "moduleName": "BBSDK",
             "declAttributes": [
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -19461,7 +20185,8 @@
             "moduleName": "BBSDK",
             "declAttributes": [
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -19505,7 +20230,8 @@
             "moduleName": "BBSDK",
             "declAttributes": [
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -19549,7 +20275,8 @@
             "moduleName": "BBSDK",
             "declAttributes": [
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -19632,7 +20359,8 @@
         "mangledName": "$s5BBSDK8BBOffsetV",
         "moduleName": "BBSDK",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
         "conformances": [
           {
@@ -20523,14 +21251,14 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/MetadataManager\/BBMetadataWorker.swift",
       "kind": "StringLiteral",
-      "offset": 31287,
+      "offset": 31855,
       "length": 5,
       "value": "\"mp4\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/MetadataManager\/BBMetadataWorker.swift",
       "kind": "BooleanLiteral",
-      "offset": 50480,
+      "offset": 51752,
       "length": 5,
       "value": "false"
     },
@@ -20775,7 +21503,7 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasView.swift",
       "kind": "Array",
-      "offset": 17862,
+      "offset": 18383,
       "length": 2,
       "value": "[]"
     },
@@ -21300,7 +22028,7 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/BBFeatureController.swift",
       "kind": "StringLiteral",
-      "offset": 711,
+      "offset": 743,
       "length": 22,
       "value": "\"bbsdk.featureOptions\""
     },
@@ -21803,169 +22531,190 @@
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1554,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 917,
+      "offset": 1740,
       "length": 14,
       "value": "\"placeholders\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
+      "kind": "StringLiteral",
+      "offset": 1938,
+      "length": 10,
+      "value": "\"UTC-msec\""
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
+      "kind": "StringLiteral",
+      "offset": 2101,
+      "length": 18,
+      "value": "\"recievedGameTime\""
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "IntegerLiteral",
-      "offset": 1348,
+      "offset": 2350,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "IntegerLiteral",
-      "offset": 1358,
+      "offset": 2360,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "IntegerLiteral",
-      "offset": 1441,
+      "offset": 2443,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "IntegerLiteral",
-      "offset": 1478,
+      "offset": 2480,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "FloatLiteral",
-      "offset": 1539,
+      "offset": 2541,
       "length": 5,
       "value": "29.97"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "IntegerLiteral",
-      "offset": 1554,
+      "offset": 2556,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "BooleanLiteral",
-      "offset": 1571,
+      "offset": 2573,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "IntegerLiteral",
-      "offset": 1585,
+      "offset": 2587,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "BooleanLiteral",
-      "offset": 1642,
+      "offset": 2644,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "Array",
-      "offset": 4621,
+      "offset": 7465,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "IntegerLiteral",
-      "offset": 4838,
+      "offset": 7682,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "IntegerLiteral",
-      "offset": 4845,
+      "offset": 7689,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 4866,
+      "offset": 7710,
       "length": 6,
       "value": "\"Test\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "Array",
-      "offset": 4894,
+      "offset": 7738,
       "length": 19,
       "value": "[0, 0, 0, 0, 0, 0, 0, 0, 0]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "Array",
-      "offset": 4967,
+      "offset": 7811,
       "length": 3,
       "value": "[0]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 7246,
+      "offset": 10312,
       "length": 5,
       "value": "\"FPS\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 7274,
+      "offset": 10340,
       "length": 8,
       "value": "\"Height\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 7309,
+      "offset": 10375,
       "length": 12,
       "value": "\"Interlaced\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 7343,
+      "offset": 10409,
       "length": 7,
       "value": "\"Width\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 9274,
+      "offset": 12329,
       "length": 9,
       "value": "\"shot3pt\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 10443,
+      "offset": 13602,
       "length": 6,
       "value": "\"locs\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 10470,
+      "offset": 13629,
       "length": 8,
       "value": "\"player\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/BBMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 12202,
+      "offset": 15502,
       "length": 10,
       "value": "\"tranform\""
     },
@@ -22056,588 +22805,602 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 3382,
+      "offset": 3530,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 3470,
+      "offset": 3618,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 3804,
+      "offset": 4031,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 4365,
+      "offset": 4941,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 4726,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
-      "kind": "BooleanLiteral",
-      "offset": 5280,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
-      "kind": "BooleanLiteral",
-      "offset": 5607,
+      "offset": 5313,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 5833,
+      "offset": 5540,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 6184,
+      "offset": 5990,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 6533,
+      "offset": 6277,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 6861,
+      "offset": 6606,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 7195,
+      "offset": 6941,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 7433,
+      "offset": 7180,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 7664,
+      "offset": 7412,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 7886,
+      "offset": 7635,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 8109,
+      "offset": 7859,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 8334,
+      "offset": 8085,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 8560,
+      "offset": 8312,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 8797,
+      "offset": 8549,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 9054,
+      "offset": 8806,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 9319,
+      "offset": 9071,
       "length": 30,
       "value": "\"Allow Render Closed Captions\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 9271,
+      "offset": 9023,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "Array",
-      "offset": 14328,
+      "offset": 14173,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 14460,
+      "offset": 14305,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 14571,
+      "offset": 14416,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 14665,
+      "offset": 14510,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 14814,
+      "offset": 14659,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "Dictionary",
-      "offset": 14962,
+      "offset": 14807,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "Array",
-      "offset": 15248,
+      "offset": 15093,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "Array",
-      "offset": 15390,
+      "offset": 15235,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "Array",
-      "offset": 15523,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
-      "kind": "Array",
-      "offset": 15816,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
-      "kind": "Array",
-      "offset": 16058,
+      "offset": 15368,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 16604,
+      "offset": 15924,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
+      "kind": "Array",
+      "offset": 16085,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
+      "kind": "Array",
+      "offset": 16282,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
+      "kind": "Array",
+      "offset": 16632,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
+      "kind": "BooleanLiteral",
+      "offset": 17178,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 17652,
+      "offset": 18648,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 17715,
+      "offset": 18711,
       "length": 33,
       "value": "\"com.bb.mediasession.videoOutput\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 17832,
+      "offset": 18828,
       "length": 36,
       "value": "\"com.bb.mediasession.metadataOutput\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 17951,
+      "offset": 18947,
       "length": 35,
       "value": "\"com.bb.mediasession.legibleOutput\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 18194,
+      "offset": 19190,
       "length": 17,
       "value": "\"didChangeOffset\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 18226,
+      "offset": 19222,
       "length": 8,
       "value": "\"offset\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 18293,
+      "offset": 19289,
       "length": 13,
       "value": "\"last_offset\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 18149,
+      "offset": 19145,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 19312,
+      "offset": 20308,
       "length": 33,
       "value": "\"BBMediaSession.adFileName.queue\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 20555,
+      "offset": 21553,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 20621,
+      "offset": 21619,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 22119,
+      "offset": 23117,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "FloatLiteral",
-      "offset": 22328,
+      "offset": 23326,
       "length": 3,
       "value": "0.1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "FloatLiteral",
-      "offset": 22520,
+      "offset": 23518,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 22954,
+      "offset": 23952,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "FloatLiteral",
-      "offset": 23156,
+      "offset": 24154,
       "length": 3,
       "value": "0.1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "FloatLiteral",
-      "offset": 23340,
+      "offset": 24338,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "FloatLiteral",
-      "offset": 23647,
+      "offset": 24645,
       "length": 3,
       "value": "3.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 24506,
+      "offset": 25504,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 24630,
+      "offset": 25823,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 24714,
+      "offset": 25907,
       "length": 11,
       "value": "\"com.bbsdk\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 24737,
+      "offset": 25930,
       "length": 16,
       "value": "\"BBMediaSession\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 24902,
+      "offset": 26095,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 25278,
+      "offset": 26471,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 26327,
+      "offset": 27520,
       "length": 46,
       "value": "\"BBMediaSession.currentPlayheadTimecode.queue\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 26986,
+      "offset": 28179,
       "length": 3,
       "value": "250"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "FloatLiteral",
-      "offset": 28308,
+      "offset": 29501,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "FloatLiteral",
-      "offset": 28416,
+      "offset": 29609,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 51445,
+      "offset": 53880,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 51493,
+      "offset": 53928,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 51531,
+      "offset": 53966,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 51575,
+      "offset": 54010,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 51621,
+      "offset": 54056,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 51672,
+      "offset": 54107,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55734,
+      "offset": 58268,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 55794,
+      "offset": 58328,
       "length": 27,
       "value": "\"bbmediakit.mediaDataQueue\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55951,
+      "offset": 58485,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
+      "kind": "BooleanLiteral",
+      "offset": 63318,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
+      "kind": "BooleanLiteral",
+      "offset": 63451,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 66197,
+      "offset": 69804,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "FloatLiteral",
-      "offset": 67780,
+      "offset": 71387,
       "length": 3,
       "value": "0.2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 68035,
+      "offset": 71642,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 76654,
+      "offset": 80261,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 77179,
+      "offset": 81237,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 140114,
+      "offset": 148697,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/_BBMediaSessionImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 147897,
+      "offset": 156964,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBSlotLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 794,
+      "offset": 1142,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBSlotLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 1223,
+      "offset": 1621,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBSlotLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 1329,
+      "offset": 2278,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBSlotLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 1543,
+      "offset": 2858,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBSlotLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 1659,
+      "offset": 2974,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBSlotLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 1678,
+      "offset": 2993,
       "length": 1,
       "value": "0"
     },
@@ -22686,42 +23449,42 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBOverlaySpec.swift",
       "kind": "Dictionary",
-      "offset": 1657,
+      "offset": 1756,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBOverlaySpec.swift",
       "kind": "Dictionary",
-      "offset": 1789,
+      "offset": 1922,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBOverlaySpec.swift",
       "kind": "Dictionary",
-      "offset": 1892,
+      "offset": 2074,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBOverlaySpec.swift",
       "kind": "StringLiteral",
-      "offset": 2044,
+      "offset": 2226,
       "length": 5,
       "value": "\"1.0\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBOverlaySpec.swift",
       "kind": "Array",
-      "offset": 2234,
+      "offset": 2416,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/Overlay\/BBOverlaySpec.swift",
       "kind": "Array",
-      "offset": 2415,
+      "offset": 2597,
       "length": 2,
       "value": "[]"
     },
@@ -22791,7 +23554,7 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayFrame.swift",
       "kind": "IntegerLiteral",
-      "offset": 2928,
+      "offset": 3711,
       "length": 1,
       "value": "0"
     },
@@ -22811,141 +23574,393 @@
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
+      "kind": "StringLiteral",
+      "offset": 460,
+      "length": 11,
+      "value": "\"com.bbsdk\""
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Dictionary",
-      "offset": 1791,
+      "offset": 2174,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "StringLiteral",
-      "offset": 2097,
+      "offset": 3208,
       "length": 27,
       "value": "\"com.bbsdk.overlay.artwork\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 2221,
+      "offset": 3332,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 2271,
+      "offset": 3382,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Dictionary",
-      "offset": 2380,
+      "offset": 3491,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Dictionary",
-      "offset": 2520,
+      "offset": 3631,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Array",
-      "offset": 2564,
+      "offset": 3675,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Array",
-      "offset": 2606,
+      "offset": 3717,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Dictionary",
-      "offset": 2655,
+      "offset": 3771,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Dictionary",
-      "offset": 2851,
+      "offset": 3967,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Dictionary",
-      "offset": 2906,
+      "offset": 4022,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 2940,
+      "offset": 4056,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Dictionary",
-      "offset": 2989,
+      "offset": 4105,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Array",
-      "offset": 3034,
+      "offset": 4150,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "Array",
-      "offset": 3168,
+      "offset": 4284,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
+      "kind": "Array",
+      "offset": 4480,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
+      "kind": "Array",
+      "offset": 4536,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
+      "kind": "Dictionary",
+      "offset": 4853,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 3210,
+      "offset": 5003,
       "length": 3,
       "value": "128"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 3252,
+      "offset": 5045,
       "length": 3,
       "value": "256"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 3376,
+      "offset": 5084,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5207,
       "length": 2,
       "value": "90"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayArtworkStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 3910,
+      "offset": 5813,
       "length": 1,
       "value": "0"
     },
     {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "FloatLiteral",
+      "offset": 2180,
+      "length": 3,
+      "value": "0.1"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "Array",
+      "offset": 7956,
+      "length": 12,
+      "value": "[0, 1, 2, 3]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "FloatLiteral",
+      "offset": 8052,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8073,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8079,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8130,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8135,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8208,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8379,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8391,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8403,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8415,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8421,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8446,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8452,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8501,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8506,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8513,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "FloatLiteral",
+      "offset": 8697,
+      "length": 5,
+      "value": "1e-12"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8758,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8764,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8808,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8985,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8991,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9162,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9180,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9327,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9333,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBFloorArtGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9364,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBArtworkRasterizer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 797,
+      "length": 4,
+      "value": "4096"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBArtworkRasterizer.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1260,
+      "length": 4,
+      "value": "true"
+    },
+    {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBArtworkRasterizer.swift",
       "kind": "StringLiteral",
-      "offset": 2324,
+      "offset": 3363,
       "length": 34,
       "value": "\"(?<![:A-Za-z0-9_.-])href(\\s*=)\""
     },
@@ -22959,191 +23974,296 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBTemplateFiller.swift",
       "kind": "Array",
-      "offset": 5567,
+      "offset": 6381,
       "length": 49,
       "value": "[\"name\", \"NAME\", \"id\", \"team\", \"jersey\", \"color\"]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBTemplateFiller.swift",
       "kind": "Dictionary",
-      "offset": 5697,
+      "offset": 6511,
       "length": 88,
       "value": "[(\"name\", \"\"), (\"NAME\", \"\"), (\"id\", \"\"), (\"team\", \"\"), (\"jersey\", \"\"), (\"color\", \"\")]"
     },
     {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBTemplatePlan.swift",
+      "kind": "Array",
+      "offset": 9674,
+      "length": 112,
+      "value": "[\"g\", \"use\", \"rect\", \"circle\", \"ellipse\", \"line\", \"polyline\", \"polygon\", \"path\", \"text\", \"image\"]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBTemplatePlan.swift",
+      "kind": "Array",
+      "offset": 9928,
+      "length": 110,
+      "value": "[\"defs\", \"clipPath\", \"mask\", \"linearGradient\", \"radialGradient\", \"pattern\", \"symbol\", \"marker\"]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBTemplatePlan.swift",
+      "kind": "Array",
+      "offset": 10117,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBTemplatePlan.swift",
+      "kind": "Array",
+      "offset": 10150,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBTemplatePlan.swift",
+      "kind": "Array",
+      "offset": 10185,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBTemplatePlan.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10308,
+      "length": 4,
+      "value": "true"
+    },
+    {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 329,
+      "offset": 344,
       "length": 3,
       "value": "128"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 335,
+      "offset": 350,
       "length": 4,
       "value": "1024"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 372,
+      "offset": 387,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 376,
+      "offset": 391,
       "length": 4,
       "value": "1024"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 415,
+      "offset": 430,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 420,
+      "offset": 435,
       "length": 4,
       "value": "1024"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 461,
+      "offset": 476,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 499,
+      "offset": 514,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 664,
+      "offset": 679,
       "length": 2,
       "value": "32"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 699,
+      "offset": 714,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 745,
+      "offset": 760,
       "length": 3,
       "value": "120"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 783,
+      "offset": 798,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 823,
+      "offset": 838,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "Array",
-      "offset": 1028,
+      "offset": 1043,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "Array",
-      "offset": 1151,
+      "offset": 1166,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "Array",
-      "offset": 1380,
+      "offset": 1395,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
+      "kind": "StringLiteral",
+      "offset": 2070,
+      "length": 60,
+      "value": "\"BBSDK doesn't draw SVG tooltips yet; use .builtIn or .none\""
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "Array",
-      "offset": 8221,
+      "offset": 10467,
       "length": 199,
       "value": "[\"svg\", \"g\", \"defs\", \"use\", \"rect\", \"circle\", \"ellipse\", \"line\", \"polyline\", \"polygon\", \"path\", \"linearGradient\", \"radialGradient\", \"stop\", \"clipPath\", \"mask\", \"text\", \"image\"]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "Array",
-      "offset": 8522,
+      "offset": 10768,
       "length": 519,
       "value": "[\"x\", \"y\", \"width\", \"height\", \"rx\", \"ry\", \"cx\", \"cy\", \"r\", \"x1\", \"y1\", \"x2\", \"y2\", \"points\", \"d\", \"viewBox\", \"transform\", \"opacity\", \"fill\", \"fill-opacity\", \"fill-rule\", \"stroke\", \"stroke-opacity\", \"stroke-width\", \"stroke-linecap\", \"stroke-linejoin\", \"stroke-dasharray\", \"stop-color\", \"stop-opacity\", \"offset\", \"gradientUnits\", \"maskUnits\", \"clip-path\", \"mask\", \"id\", \"xlink:href\", \"href\", \"font-family\", \"font-size\", \"text-anchor\", \"xmlns\", \"xmlns:xlink\"]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "StringLiteral",
-      "offset": 9174,
+      "offset": 11514,
       "length": 15,
       "value": "\"BBPLACEHOLDER\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
+      "kind": "StringLiteral",
+      "offset": 11664,
+      "length": 24,
+      "value": "\"data:image\/png;base64,\""
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "Array",
-      "offset": 11701,
+      "offset": 12399,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
+      "kind": "Array",
+      "offset": 12506,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
+      "kind": "Array",
+      "offset": 12549,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
+      "kind": "Array",
+      "offset": 19914,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
+      "kind": "Array",
+      "offset": 19979,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
+      "kind": "Array",
+      "offset": 20020,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
+      "kind": "Array",
+      "offset": 20063,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 11764,
+      "offset": 20095,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "Dictionary",
-      "offset": 12095,
+      "offset": 20426,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "Dictionary",
-      "offset": 14032,
+      "offset": 22825,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "Dictionary",
-      "offset": 14084,
+      "offset": 22877,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14116,
+      "offset": 22909,
       "length": 3,
       "value": "256"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBOverlayValidator.swift",
+      "kind": "Array",
+      "offset": 24027,
+      "length": 48,
+      "value": "[0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Overlay\/BBMotion.swift",
@@ -23204,86 +24324,100 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 7292,
+      "offset": 7272,
       "length": 3,
       "value": "249"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 7296,
+      "offset": 7276,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 7310,
+      "offset": 7290,
       "length": 3,
       "value": "108"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 7314,
+      "offset": 7294,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 7327,
+      "offset": 7307,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 7329,
+      "offset": 7309,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 7343,
+      "offset": 7323,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 8574,
+      "offset": 8554,
       "length": 5,
       "value": "0.685"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 8617,
+      "offset": 8597,
       "length": 4,
       "value": "0.49"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 8729,
+      "offset": 8709,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 8784,
+      "offset": 8764,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 9310,
+      "offset": 9290,
       "length": 3,
       "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
+      "kind": "FloatLiteral",
+      "offset": 9294,
+      "length": 5,
+      "value": "255.0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
+      "kind": "FloatLiteral",
+      "offset": 9308,
+      "length": 5,
+      "value": "126.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
@@ -23295,273 +24429,259 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 9328,
-      "length": 5,
-      "value": "126.0"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
-      "kind": "FloatLiteral",
-      "offset": 9334,
-      "length": 5,
-      "value": "255.0"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
-      "kind": "FloatLiteral",
-      "offset": 9347,
+      "offset": 9327,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 9351,
+      "offset": 9331,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 9365,
+      "offset": 9345,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 9408,
+      "offset": 9388,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 9602,
+      "offset": 9582,
       "length": 5,
       "value": "0.125"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "StringLiteral",
-      "offset": 9825,
+      "offset": 9805,
       "length": 8,
       "value": "\"PLAYER\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 10040,
+      "offset": 10020,
       "length": 4,
       "value": "0.19"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "StringLiteral",
-      "offset": 10331,
+      "offset": 10311,
       "length": 10,
       "value": "\"VERTICAL\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 10552,
+      "offset": 10532,
       "length": 4,
       "value": "0.42"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 10687,
+      "offset": 10667,
       "length": 5,
       "value": "0.172"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "BooleanLiteral",
-      "offset": 11054,
+      "offset": 11034,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 11298,
+      "offset": 11278,
       "length": 5,
       "value": "0.088"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "StringLiteral",
-      "offset": 11440,
+      "offset": 11420,
       "length": 4,
       "value": "\"IN\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 11498,
+      "offset": 11478,
       "length": 3,
       "value": "249"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 11502,
+      "offset": 11482,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 11516,
+      "offset": 11496,
       "length": 3,
       "value": "108"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 11520,
+      "offset": 11500,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 11533,
+      "offset": 11513,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 11535,
+      "offset": 11515,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 11549,
+      "offset": 11529,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "BooleanLiteral",
-      "offset": 11683,
+      "offset": 11663,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15443,
+      "offset": 15407,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15472,
+      "offset": 15436,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15523,
+      "offset": 15487,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15565,
+      "offset": 15529,
       "length": 2,
       "value": "28"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15604,
+      "offset": 15568,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 15666,
+      "offset": 15630,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15723,
+      "offset": 15687,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15750,
+      "offset": 15714,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15805,
+      "offset": 15769,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15832,
+      "offset": 15796,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15887,
+      "offset": 15851,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15914,
+      "offset": 15878,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15969,
+      "offset": 15933,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "IntegerLiteral",
-      "offset": 15996,
+      "offset": 15960,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 16316,
+      "offset": 16280,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/DunkRenderer\/BBPlayerVerticalRenderer.swift",
       "kind": "FloatLiteral",
-      "offset": 16810,
+      "offset": 16774,
       "length": 3,
       "value": "0.5"
     },
@@ -24506,42 +25626,42 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/BBSessionConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 796,
+      "offset": 944,
       "length": 40,
       "value": "\"https:\/\/d23f0hnu1suuxu.cloudfront.net\/\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/BBSessionConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 867,
+      "offset": 1015,
       "length": 38,
       "value": "\"https:\/\/dwu3k7rrxk5s3.cloudfront.net\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/BBSessionConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 943,
+      "offset": 1091,
       "length": 16,
       "value": "\"bbtestexternal\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/BBSessionConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 3559,
+      "offset": 3707,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/BBSessionConfiguration.swift",
       "kind": "Array",
-      "offset": 3604,
+      "offset": 3752,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/BBSessionConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 3622,
+      "offset": 3770,
       "length": 4,
       "value": "true"
     },
@@ -24729,15 +25849,22 @@
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererPool\/BBCanvasRendererResultPool.swift",
+      "kind": "BooleanLiteral",
+      "offset": 919,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererPool\/BBCanvasRendererResultPool.swift",
       "kind": "IntegerLiteral",
-      "offset": 1352,
+      "offset": 1616,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererPool\/BBCanvasRendererResultPool.swift",
       "kind": "Array",
-      "offset": 1493,
+      "offset": 1757,
       "length": 2,
       "value": "[]"
     },
@@ -24855,330 +25982,344 @@
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1845,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "Dictionary",
-      "offset": 2114,
+      "offset": 2333,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
+      "kind": "Dictionary",
+      "offset": 2560,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2809,
+      "offset": 3255,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2812,
+      "offset": 3258,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2815,
+      "offset": 3261,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2818,
+      "offset": 3264,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2846,
+      "offset": 3292,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2849,
+      "offset": 3295,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2852,
+      "offset": 3298,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2855,
+      "offset": 3301,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2883,
+      "offset": 3329,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2886,
+      "offset": 3332,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2889,
+      "offset": 3335,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2892,
+      "offset": 3338,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2920,
+      "offset": 3366,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2923,
+      "offset": 3369,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2926,
+      "offset": 3372,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2929,
+      "offset": 3375,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3016,
+      "offset": 3462,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3019,
+      "offset": 3465,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3022,
+      "offset": 3468,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3025,
+      "offset": 3471,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3053,
+      "offset": 3499,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3056,
+      "offset": 3502,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3060,
+      "offset": 3506,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3063,
+      "offset": 3509,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3091,
+      "offset": 3537,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3094,
+      "offset": 3540,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3097,
+      "offset": 3543,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3100,
+      "offset": 3546,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3128,
+      "offset": 3574,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3131,
+      "offset": 3577,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3134,
+      "offset": 3580,
       "length": 1,
       "value": "0"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3137,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3205,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3245,
-      "length": 1,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3451,
-      "length": 3,
-      "value": "400"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3464,
-      "length": 3,
-      "value": "300"
-    },
-    {
-      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3483,
-      "length": 1,
-      "value": "3"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
       "offset": 3583,
-      "length": 3,
-      "value": "400"
+      "length": 1,
+      "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3596,
-      "length": 3,
-      "value": "300"
+      "offset": 3651,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3615,
+      "offset": 3691,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3703,
+      "offset": 3897,
       "length": 3,
       "value": "400"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3716,
+      "offset": 3910,
       "length": 3,
       "value": "300"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3735,
+      "offset": 3929,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3837,
+      "offset": 4029,
       "length": 3,
       "value": "400"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3850,
+      "offset": 4042,
       "length": 3,
       "value": "300"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3869,
+      "offset": 4061,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4149,
+      "length": 3,
+      "value": "400"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4162,
+      "length": 3,
+      "value": "300"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4181,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4283,
+      "length": 3,
+      "value": "400"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4296,
+      "length": 3,
+      "value": "300"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4315,
       "length": 1,
       "value": "3"
     },
@@ -25220,14 +26361,14 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/BBScalingModeEnums.swift",
       "kind": "IntegerLiteral",
-      "offset": 207,
+      "offset": 472,
       "length": 4,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Public\/BBScalingModeEnums.swift",
       "kind": "IntegerLiteral",
-      "offset": 221,
+      "offset": 542,
       "length": 7,
       "value": "2"
     },
@@ -25237,6 +26378,76 @@
       "offset": 1414,
       "length": 2,
       "value": "60"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBLineupTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 882,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBLineupTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 919,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBLineupTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 957,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBLineupTracker.swift",
+      "kind": "FloatLiteral",
+      "offset": 997,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBLineupTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1140,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBLineupTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1258,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBLineupTracker.swift",
+      "kind": "Dictionary",
+      "offset": 1435,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBLineupTracker.swift",
+      "kind": "Dictionary",
+      "offset": 1556,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBLineupTracker.swift",
+      "kind": "Array",
+      "offset": 1722,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBFrameTimeReader.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2446,
+      "length": 4,
+      "value": "2000"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/Legacy\/BBPixelBufferRendererView.swift",
@@ -25262,16 +26473,37 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererPool\/BBCanvasRendererFrameBufferPool.swift",
       "kind": "IntegerLiteral",
-      "offset": 960,
+      "offset": 970,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererPool\/BBCanvasRendererFrameBufferPool.swift",
       "kind": "Array",
-      "offset": 1151,
+      "offset": 1161,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererPool\/BBCanvasRendererFrameBufferPool.swift",
+      "kind": "StringLiteral",
+      "offset": 1246,
+      "length": 20,
+      "value": "\"com.bbsdk.renderer\""
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererPool\/BBCanvasRendererFrameBufferPool.swift",
+      "kind": "StringLiteral",
+      "offset": 1278,
+      "length": 17,
+      "value": "\"FrameBufferPool\""
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererPool\/BBCanvasRendererFrameBufferPool.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1425,
+      "length": 1,
+      "value": "2"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Extensions\/UIView+Extensions.swift",
@@ -25296,15 +26528,22 @@
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBMetadataFeatureHandler.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1776,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBMetadataFeatureHandler.swift",
       "kind": "Array",
-      "offset": 1667,
+      "offset": 2002,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/BBMetadataFeatureHandler.swift",
       "kind": "Array",
-      "offset": 2271,
+      "offset": 2606,
       "length": 2,
       "value": "[]"
     },
@@ -26163,6 +27402,20 @@
       "value": "\"The tracking data's occlusion masks can't be read\""
     },
     {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Utils\/BBError+Codes.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3522,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Utils\/BBError+Codes.swift",
+      "kind": "StringLiteral",
+      "offset": 3576,
+      "length": 68,
+      "value": "\"A frame's overlay couldn't be drawn; the video plays on without it\""
+    },
+    {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/Events\/BBRenderAugmentationEventTracker.swift",
       "kind": "Dictionary",
       "offset": 4583,
@@ -26207,35 +27460,35 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBContext.swift",
       "kind": "StringLiteral",
-      "offset": 554,
+      "offset": 627,
       "length": 19,
       "value": "\"com.bbsdk.context\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBContext.swift",
       "kind": "StringLiteral",
-      "offset": 585,
+      "offset": 658,
       "length": 15,
       "value": "\"TextureLoader\""
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBContext.swift",
       "kind": "BooleanLiteral",
-      "offset": 680,
+      "offset": 749,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBContext.swift",
       "kind": "IntegerLiteral",
-      "offset": 762,
+      "offset": 1236,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBContext.swift",
       "kind": "BooleanLiteral",
-      "offset": 22210,
+      "offset": 23088,
       "length": 5,
       "value": "false"
     },
@@ -26361,7 +27614,7 @@
     {
       "filePath": "\/Users\/vladimirkovtun\/work\/DTC_iOS\/BBMediaKit-Framework\/BBSDK\/Private\/CanvasView\/BBCanvasRenderer\/BBCanvasRendererComponents\/BBCanvasRendererComponentRenderController+Overlay.swift",
       "kind": "IntegerLiteral",
-      "offset": 15610,
+      "offset": 17813,
       "length": 2,
       "value": "12"
     },

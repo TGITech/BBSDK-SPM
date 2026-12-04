@@ -114,9 +114,7 @@ public struct BBPlayer : Swift.Hashable, Swift.Sendable, Swift.CustomStringConve
   public let shortName: Swift.String
   public let teamIdentifier: Swift.String
   public let jerseyNumber: Swift.String?
-  public var displayName: Swift.String {
-    get
-  }
+  public let displayName: Swift.String
   #if compiler(>=5.3) && $NonescapableTypes
   public init(identifier: Swift.String, teamIdentifier: Swift.String, displayName: Swift.String, jerseyNumber: Swift.String? = nil)
   #endif
@@ -336,6 +334,20 @@ public struct BBDiagnostics : Swift.Sendable, Swift.CustomStringConvertible {
     get
   }
 }
+public struct BBFrameTime : Swift.Hashable, Swift.Sendable, Swift.CustomStringConvertible {
+  public let timecode: Swift.String
+  public let wallclock: Foundation.Date?
+  public let period: Swift.Int?
+  public let gameClock: Swift.String?
+  public var description: Swift.String {
+    get
+  }
+  public static func == (a: BBSDK.BBFrameTime, b: BBSDK.BBFrameTime) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
 public protocol BBMediaSessionDataSource : AnyObject {
   #if compiler(>=5.3) && $NonescapableTypes
   func mediaSessionCurrentDate(_ session: BBSDK.BBMediaSession) -> Foundation.Date?
@@ -373,6 +385,9 @@ extension BBSDK.BBMediaSessionDelegate {
   @_Concurrency.MainActor func mediaSession(_ sender: BBSDK.BBMediaSession, didChangePossessionPlayer player: BBSDK.BBPlayer?)
   #endif
   @_Concurrency.MainActor func mediaSession(_ sender: BBSDK.BBMediaSession, didChangeSelectedPlayers identifiers: Swift.Set<Swift.String>, byTap: Swift.Bool)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor func mediaSession(_ sender: BBSDK.BBMediaSession, didChangeFrameTime frameTime: BBSDK.BBFrameTime?)
+  #endif
 }
 extension BBSDK.BBMediaSessionChangeDelegate {
   @_Concurrency.MainActor public func mediaSession(_ sender: BBSDK.BBMediaSession, didChangeBallPosition position: CoreFoundation.CGPoint, timecode: Swift.String, mediaTime: CoreMedia.CMTime)
@@ -381,6 +396,9 @@ extension BBSDK.BBMediaSessionChangeDelegate {
   @_Concurrency.MainActor public func mediaSession(_ sender: BBSDK.BBMediaSession, didChangePossessionPlayer player: BBSDK.BBPlayer?)
   #endif
   @_Concurrency.MainActor public func mediaSession(_ sender: BBSDK.BBMediaSession, didChangeSelectedPlayers identifiers: Swift.Set<Swift.String>, byTap: Swift.Bool)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor public func mediaSession(_ sender: BBSDK.BBMediaSession, didChangeFrameTime frameTime: BBSDK.BBFrameTime?)
+  #endif
 }
 @_Concurrency.MainActor public protocol BBMediaSessionControlling : AnyObject {
   #if compiler(>=5.3) && $NonescapableTypes
@@ -559,6 +577,11 @@ extension BBSDK.BBMediaSession {
   }
   #if compiler(>=5.3) && $NonescapableTypes
   @_Concurrency.MainActor final public var possessionPlayer: BBSDK.BBPlayer? {
+    get
+  }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor final public var frameTime: BBSDK.BBFrameTime? {
     get
   }
   #endif
